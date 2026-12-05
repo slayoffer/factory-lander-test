@@ -1,2 +1,3 @@
 # factory-lander-test
-Public sandbox for testing an automated pull-request publisher
+
+This public repository is a sandbox for testing an automated pull-request publisher.
